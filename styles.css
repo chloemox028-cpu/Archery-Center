@@ -1,0 +1,91 @@
+/* General */
+body {
+    margin: 0;
+    font-family: "Monstserrat bold", "Open Sans Regular";
+    background-color: #f5f5dc;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* Skip Link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #daa520;
+    color: #f5f5dc;
+    padding: 8px;
+    z-index: 100;
+}
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Header */
+#header {
+    background-color: #5c4033;
+    color: #f5f5dc;
+    text-align: left;
+    padding: 30px;
+}
+.logo {
+    max-width: 200px;
+    height: auto;
+}
+
+/* Navigation */
+#nav {
+    background-color: #daa520;
+    text-align: center;
+    padding: 10px;
+}
+#nav a {
+    color: #f5f5dc;
+    margin: 0 15px;
+    text-decoration: none;
+}
+#nav a:focus,
+#nav a:hover {
+    color: greenyellow;
+    text-decoration: underline;
+}
+
+/* Content */
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+.content section,
+.content aside {
+    flex: 1 1 300px;
+}
+
+/* Grid for Menu */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Images */
+.responsive-img {
+    width: 30%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Footer */
+#footer {
+    background-color: #5c4033;
+    color: #f5f5dc;
+    text-align: center;
+    padding: 15px;
+}
+
+h2:hover { 
+  color: #5c4033; 
+}
